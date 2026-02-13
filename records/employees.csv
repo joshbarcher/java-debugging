@@ -1,0 +1,11 @@
+id,name,department,salary,fullTime
+1,Alice Johnson,Engineering,95000,true
+2,Bob Smith,Sales,72000,true
+3,Carla Gomez,Engineering,105000,true
+4,David Lee,Marketing,68000,false
+5,Evans Tom,Engineering,99000,true
+6,Frank Wu,Sales,not_available,true
+7,Gina Patel,Engineering,88000,TRUE
+8,Hannah Ross,Marketing,76000,false
+9,Ian Moore,Sales,82000
+10,Jane Kim,Engineering,0,true,EXTRA
